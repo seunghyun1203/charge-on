@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="창원시 전기차 스마트 충전소 추천 앱">
+  <title>CHARGE ON</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <div class="brand">⚡ CHARGE ON</div>
+    <div class="subtitle">SMART EV CHARGING</div>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <div class="welcome">안녕하세요!</div>
+      <h1>오늘도 스마트하게<br>충전하세요.</h1>
+
+      <div class="battery-card">
+        <p>현재 배터리 잔량</p>
+        <div id="batteryValue" class="battery-value">30%</div>
+        <div class="battery-track">
+          <div id="batteryBar" class="battery-bar"></div>
+        </div>
+        <p>목표 충전량 80%</p>
+      </div>
+
+      <div class="card">
+        <h3>내 차량 정보</h3>
+        <label>현재 배터리 (%)</label>
+        <input id="soc" type="number" value="30" min="0" max="100">
+        <label>배터리 용량 (kWh)</label>
+        <input id="capacity" type="number" value="60" min="1">
+        <label>목표 충전량 (%)</label>
+        <input id="target" type="number" value="80" min="0" max="100">
+        <button onclick="recommend()">충전소 추천받기 ⚡</button>
+      </div>
+    </section>
+
+    <section id="stations" class="page">
+      <h1>충전소 찾기</h1>
+      <p class="muted">창원시 교육용 예시 데이터</p>
+      <div id="stationList"></div>
+    </section>
+
+    <section id="recommend" class="page">
+      <h1>스마트 충전 추천</h1>
+      <p class="muted">예상 이동시간과 충전시간을 비교합니다.</p>
+      <div id="recommendList">홈에서 차량 정보를 입력하고 추천받으세요.</div>
+    </section>
+
+    <section id="distribution" class="page">
+      <h1>수요 분산 분석</h1>
+      <p class="muted">예시 데이터에 기반한 시뮬레이션</p>
+      <button onclick="runSimulation()">시뮬레이션 실행</button>
+      <div id="simulationResult"></div>
+    </section>
+
+    <section id="my" class="page">
+      <h1>MY PAGE</h1>
+      <div class="card">
+        <h3>CHARGE ON</h3>
+        <p>창원시 전기차 스마트 충전소 추천 시스템</p>
+        <p>그루트 팀 프로젝트</p>
+      </div>
+    </section>
+  </main>
+
+  <nav>
+    <button onclick="showPage('home')">⌂<small>홈</small></button>
+    <button onclick="showPage('stations')">⚡<small>충전소</small></button>
+    <button onclick="showPage('recommend')">✦<small>추천</small></button>
+    <button onclick="showPage('distribution')">▥<small>분산</small></button>
+    <button onclick="showPage('my')">♙<small>MY</small></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
