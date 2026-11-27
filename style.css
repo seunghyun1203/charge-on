@@ -1,0 +1,141 @@
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #071426;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  border-bottom: 1px solid #1c3551;
+}
+
+.brand {
+  color: #42d9ff;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.subtitle, .muted {
+  color: #829bb5;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px 16px 100px;
+}
+
+.page { display: none; }
+.page.active { display: block; }
+
+h1 { font-size: 28px; line-height: 1.4; }
+
+.welcome { color: #42d9ff; }
+
+.battery-card {
+  background: linear-gradient(135deg,#10375c,#075c78);
+  border-radius: 20px;
+  padding: 25px;
+  margin: 25px 0;
+}
+
+.battery-value {
+  font-size: 48px;
+  font-weight: bold;
+  color: #48e1ff;
+  margin: 15px 0;
+}
+
+.battery-track {
+  height: 12px;
+  background: #254968;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.battery-bar {
+  height: 100%;
+  width: 30%;
+  background: #43e2ff;
+  border-radius: 20px;
+}
+
+.card, .station {
+  background: #10233a;
+  border: 1px solid #203c58;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+label {
+  display: block;
+  margin: 15px 0 7px;
+  color: #b5c9df;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid #29435d;
+  background: #071426;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 14px;
+  background: #16b9e5;
+  color: #061629;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card button, main > section > button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.station strong { color: #4bdfff; }
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #0b1d31;
+  border-top: 1px solid #25415c;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 2px;
+}
+
+nav button {
+  background: transparent;
+  color: #d3e7f8;
+  font-size: 21px;
+  padding: 5px;
+}
+
+nav small {
+  display: block;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.result {
+  background: #102b43;
+  padding: 17px;
+  border-radius: 13px;
+  margin: 12px 0;
+  line-height: 1.8;
+}
