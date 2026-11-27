@@ -1,0 +1,10 @@
+
+{
+  "name": "CHARGE ON",
+  "short_name": "CHARGE ON",
+  "description": "창원시 전기차 스마트 충전소 추천 앱",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426"
+}
